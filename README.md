@@ -1,38 +1,32 @@
-# nika ✨
+<div align="center">
 
+# nika
 **backend engineer • gamedev • systems & tools**
 
-```
-~ annika | nika
-~ 18 • she/her • trans girl 🏳️‍⚧️
-~ pansexual • developer
-```
+<p>
+  annika | nika • 18 • she/her • trans girl 🏳️‍⚧️ • infj-a<br>
+  <i>building backends with <b>c# / rust / ts</b>, messing with gamedev and frontend on the side,<br>
+  making CLI tools for fun</i>
+</p>
 
-<p align="center">
-building backends with <b>C# / Rust / TS</b>, messing with gamedev and frontend on the side
+<p>
+  <a href="https://meowchalochka.netlify.app/">website</a> &nbsp;•&nbsp;
+  <a href="https://discord.gg/6KAcu9RRXS">discord server</a>
 </p>
 
 ---
 
-### ⚙️ backend & systems
+### backend & systems
+[![Backend](https://skillicons.dev/icons?i=cs,rust,ts,nodejs,postgres,redis&perline=6)](https://skillicons.dev)
 
-[![Backend](https://skillicons.dev/icons?i=cs,rust,ts,dotnet,postgres,redis,linux,docker,bash&perline=9)](https://skillicons.dev)
-
-### 🎮 gamedev & frontend
-
+### gamedev & frontend
 [![Gamedev](https://skillicons.dev/icons?i=unity,react,nextjs,angular,html,css&perline=6)](https://skillicons.dev)
 
-### 🛠️ tools
+### tools & creative
+[![Tools](https://skillicons.dev/icons?i=git,docker,linux,vscode,figma,blender&perline=6)](https://skillicons.dev)
 
-[![Tools](https://skillicons.dev/icons?i=visualstudio,vscode,git,github&perline=6)](https://skillicons.dev)
-
-### 🎨 design
+### design
 
 [![Design](https://skillicons.dev/icons?i=photoshop,illustrator,figma,blender,ae,pr&perline=6)](https://skillicons.dev)
 
----
-
-<p align="center">
-🌐 <a href="https://meowchalochka.netlify.app/">my site</a> &nbsp;•&nbsp;
-💬 <a href="https://discord.gg/6KAcu9RRXS">my discord server</a>
-</p>
+</div>
